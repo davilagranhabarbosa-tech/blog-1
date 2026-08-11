@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasileirão 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚽ Brasileirão 2026</h1>
+        <p>Central do Campeonato Brasileiro</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#tabela">Tabela</a>
+        <a href="#jogos">Próximos Jogos</a>
+    </nav>
+
+    <main id="inicio">
+
+        <section class="destaque">
+            <div>
+                <h2>🏆 Campeonato Brasileiro</h2>
+                <p>
+                    Acompanhe a tabela, os próximos jogos e as principais
+                    informações do campeonato.
+                </p>
+                <button onclick="mostrarMensagem()">
+                    Ver destaque
+                </button>
+            </div>
+        </section>
+
+        <section id="tabela" class="secao">
+            <h2>📊 Classificação</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Time</th>
+                        <th>PTS</th>
+                        <th>J</th>
+                        <th>V</th>
+                        <th>E</th>
+                        <th>D</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabela-times">
+                    <!-- A tabela será preenchida pelo JavaScript -->
+                </tbody>
+            </table>
+        </section>
+
+        <section id="jogos" class="secao">
+            <h2>📅 Próximos Jogos</h2>
+
+            <div class="jogos">
+
+                <div class="jogo">
+                    <span>Flamengo</span>
+                    <strong>🆚</strong>
+                    <span>Palmeiras</span>
+                    <small>20/08/2026 - 20:00</small>
+                </div>
+
+                <div class="jogo">
+                    <span>Grêmio</span>
+                    <strong>🆚</strong>
+                    <span>Bahia</span>
+                    <small>21/08/2026 - 19:30</small>
+                </div>
+
+                <div class="jogo">
+                    <span>Corinthians</span>
+                    <strong>🆚</strong>
+                    <span>Fluminense</span>
+                    <small>22/08/2026 - 21:00</small>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>⚽ Projeto de Futebol | Desenvolvido com HTML, CSS e JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
